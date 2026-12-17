@@ -13,7 +13,7 @@ import SecretsScreen from './components/secret/Secrets';
 import UserScreen from './components/user/UserScreen';
 import ClusterScreen from './components/cluster/ClusterScreen';
 import SnapWatcherScreen from './components/snapwatcher/SnapWatcherScreen';
-import SnapHookScreen from './components/snaphook/SnapHookScreen';
+import SnapHookScreen from './components/SnapHook/SnapHookScreen';
 import SettingsScreen from './components/settings/SettingsScreen';
 import { ThemeProvider } from './contexts/ThemeContext';
 
